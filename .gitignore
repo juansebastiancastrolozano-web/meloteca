@@ -1,0 +1,36 @@
+# ─── Python ─────────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ─── Entorno / Secrets ──────────────────────
+.env
+*.env
+!*.env.example
+
+# ─── Datos generados en runtime ─────────────
+data/covers/
+data/library.json
+data/dl_state.json
+data/dl_worker.lock
+data/logs/
+data/volume.json
+
+# ─── IDE / Editor ───────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Misc ───────────────────────────────────
+/tmp/
+*.log
